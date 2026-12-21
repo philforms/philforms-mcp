@@ -1,5 +1,7 @@
 # PhilForms MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-philforms-philforms-mcp-e2b54c0f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-philforms-philforms-mcp-e2b54c0f)
+
 Lets Claude, Cursor or any MCP client find, fill and verify official Philippine government forms — BIR, SSS,
 PhilHealth, Pag-IBIG, CSC, GSIS, COA, GPPB — through the [PhilForms](https://philforms.com) API. Every input on
 every supported form is mapped to its printed box, so a TIN lands digit by digit in its cells, and values the form cannot
